@@ -57,27 +57,33 @@ Os principais requisitos são:<br>
 ### Marco
 * Entrega do Header
 ### Previsão
-* Entrega dia 23/10/2025
+* Entrega dia 31/10/2025
 
 ### Marco
 * Entrega da Section 1
 ### Previsão
-* Entrega dia 23/10/2025
+* Entrega dia 04/11/2025
 
 ### Marco
 * Entrega da Section 2
 ### Previsão
-* Entrega dia 23/10/2025
+* Entrega dia 05/11/2025
 
 ### Marco
 * Entrega da Section 3
 ### Previsão
-* Entrega dia 23/10/2025
+* Entrega dia 06/11/2025
 
 ### Marco
 * Entrega do Footer
 ### Previsão
-* Entrega dia 23/10/2025
+* Entrega dia 07/11/2025
+
+### Marco
+* Hospedagem do Projeto
+### Previsão
+* Entrega dia 08/11/2025
+
 
 ## Riscos 
 ### Erro de Hospedagem (Baixo):<br>
