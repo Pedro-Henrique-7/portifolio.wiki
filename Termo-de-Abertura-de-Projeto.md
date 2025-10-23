@@ -55,14 +55,34 @@ Os principais requisitos são:<br>
 
 ## Marcos
 ### Marco
-* Entrega do Portifólio 
+* Entrega do Header
+### Previsão
+* Entrega dia 23/10/2025
+
+### Marco
+* Entrega da Section 1
+### Previsão
+* Entrega dia 23/10/2025
+
+### Marco
+* Entrega da Section 2
+### Previsão
+* Entrega dia 23/10/2025
+
+### Marco
+* Entrega da Section 3
+### Previsão
+* Entrega dia 23/10/2025
+
+### Marco
+* Entrega do Footer
 ### Previsão
 * Entrega dia 23/10/2025
 
 ## Riscos 
 ### Erro de Hospedagem (Baixo):<br>
 * Problemas ao publicar o portifólio podem atrasar a disponibilização da página.
-* Para evitar a publicação deve ser feita com cautela
+* Para evitar a publicação deve ser feita com cautela, e o tempo de espera deve ser respeitado.
 
 ### Problemas de Compatibilidade (Médio)
 * A página pode não ser responsiva limitando o publico de acesso.
@@ -73,12 +93,12 @@ Os principais requisitos são:<br>
 * Para evitar isso a comunicação deve ser clara e os projetos devem ser atuais.
 
 ## Fluxo de Caixa do Projeto 
-* Desenvolvedor Front-End Salário/Hora = R$37,50<br>
+* Desenvolvedor Front-End Salário/Hora = R$27,50<br>
 ### Horas Trabalhadas = 4<br>
 ### Pedro Henrique Desenvolvedor Front-End Jr<br>
-### Gasto com Dev = R$150,00
+### Gasto com Dev = R$110,00
 
-Valor total do Projeto = R$150,00
+Valor total do Projeto = R$110,00
 
 
 
